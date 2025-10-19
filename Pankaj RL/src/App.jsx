@@ -1,0 +1,21 @@
+import './App.css'
+import Nav from './Components/Nav'
+import MainPage from './Components/MainPage'
+import Login from './Components/Login'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+
+function App() {
+
+
+  return (
+    <Router>
+      <Nav />
+      <Routes>
+        <Route path="/" element={<MainPage />} />
+        <Route path="/login" element={<Login />} />
+      </Routes>
+    </Router>
+  )
+}
+
+export default App
